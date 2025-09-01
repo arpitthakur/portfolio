@@ -2,14 +2,16 @@ import { About, Blog, Gallery, Home, Newsletter, Person, Social, Work } from "@/
 import { Line, Logo, Row, Text } from "@once-ui-system/core";
 
 const person: Person = {
-  firstName: "Selene",
-  lastName: "Yu",
-  name: `Selene Yu`,
-  role: "Design Engineer",
+  firstName: "Arpit",
+  lastName: "Thakur",
+  name: `Arpit Thakur`,
+  role: "React Js Developer",
   avatar: "/images/avatar.jpg",
-  email: "example@gmail.com",
-  location: "Asia/Jakarta", // Expecting the IANA time zone identifier, e.g., 'Europe/Vienna'
-  languages: ["English", "Bahasa"], // optional: Leave the array empty if you don't want to display languages
+  email: "arpitthakut722@mail.com",
+  location: "Asia/Kolkata", 
+  displayLocation: "Chandigarh, India",
+  // Expecting the IANA time zone identifier, e.g., 'Europe/Vienna'
+  languages: ["English", "Hindi"], // optional: Leave the array empty if you don't want to display languages
 };
 
 const newsletter: Newsletter = {
@@ -24,18 +26,14 @@ const social: Social = [
   {
     name: "GitHub",
     icon: "github",
-    link: "https://github.com/once-ui-system",
+    link: "https://github.com/arpitthakur",
   },
   {
     name: "LinkedIn",
     icon: "linkedin",
-    link: "https://www.linkedin.com/company/once-ui/",
+    link: "https://www.linkedin.com/in/arpit-thakur-1613821a1/",
   },
-  {
-    name: "Threads",
-    icon: "threads",
-    link: "https://www.threads.com/@once_ui",
-  },
+ 
   {
     name: "Email",
     icon: "email",
@@ -49,30 +47,26 @@ const home: Home = {
   label: "Home",
   title: `${person.name}'s Portfolio`,
   description: `Portfolio website showcasing my work as a ${person.role}`,
-  headline: <>Building bridges between design and code</>,
+  headline: <>Transforming ideas into interactive React applications</>,
   featured: {
     display: true,
     title: (
-      <Row gap="12" vertical="center">
-        <strong className="ml-4">Once UI</strong>{" "}
-        <Line background="brand-alpha-strong" vert height="20" />
-        <Text marginRight="4" onBackground="brand-medium">
-          Featured work
-        </Text>
-      </Row>
+      <></>
+      // <Row gap="12" vertical="center">
+      //   <strong className="ml-4">Once UI</strong>{" "}
+      //   <Line background="brand-alpha-strong" vert height="20" />
+      //   <Text marginRight="4" onBackground="brand-medium">
+      //     Featured work
+      //   </Text>
+      // </Row>
     ),
-    href: "/work/building-once-ui-a-customizable-design-system",
-  },
+    href: "/work/building-once-ui-a-customizable-design-systems",
+  },  
   subline: (
     <>
-      I'm Selene, a design engineer at{" "}
-      <Logo
-        dark
-        icon="/trademarks/wordmark-dark.svg"
-        style={{ display: "inline-flex", top: "0.25em", marginLeft: "-0.25em" }}
-      />
-      , where I craft intuitive
-      <br /> user experiences. After hours, I build my own projects.
+      I'm Arpit Thakur, a React Js Developer at{" "}
+      Eunix Tech , where I craft 
+      <br /> Modern Web Applications with React & Next.js
     </>
   ),
 };
@@ -81,7 +75,7 @@ const about: About = {
   path: "/about",
   label: "About",
   title: `About – ${person.name}`,
-  description: `Meet ${person.name}, ${person.role} from ${person.location}`,
+  description: `Meet ${person.name}, ${person.role} from ${person.displayLocation}`,
   tableOfContent: {
     display: true,
     subItems: false,
@@ -98,9 +92,11 @@ const about: About = {
     title: "Introduction",
     description: (
       <>
-        Selene is a Jakarta-based design engineer with a passion for transforming complex challenges
-        into simple, elegant design solutions. Her work spans digital interfaces, interactive
-        experiences, and the convergence of design and technology.
+       Hey there! I’m Arpit Thakur, a passionate React.js Developer with 
+       nearly 2 years of experience in bringing ideas to life through code.
+       I believe great applications are a mix of creativity, performance, and user-centric design. 
+       My focus is on writing clean, maintainable code and building smooth user interfaces.
+      My goal is to keep growing as a developer while contributing to projects that make a real impact.
       </>
     ),
   },
@@ -109,42 +105,47 @@ const about: About = {
     title: "Work Experience",
     experiences: [
       {
-        company: "FLY",
-        timeframe: "2022 - Present",
-        role: "Senior Design Engineer",
+        company: "Eunix Tech",
+        timeframe: "2024 - Present",
+        role: "React Js Developer",
         achievements: [
           <>
-            Redesigned the UI/UX for the FLY platform, resulting in a 20% increase in user
-            engagement and 30% faster load times.
+           Worked on multiple projects involving React.js and Next.js, contributing to both 
+           front-end development and performance optimization.
           </>,
           <>
-            Spearheaded the integration of AI tools into design workflows, enabling designers to
-            iterate 50% faster.
+            Developed and integrated new features based on 
+            client requirements to deliver scalable and responsive web applications.
+          </>,
+          <>
+            Collaborated with cross-functional teams to ensure timely project delivery.
+
+          Focused on writing clean, maintainable code while following best practices in 
+          modern JavaScript frameworks.
           </>,
         ],
         images: [
-          // optional: leave the array empty if you don't want to display images
-          {
-            src: "/images/projects/project-01/cover-01.jpg",
-            alt: "Once UI Project",
-            width: 16,
-            height: 9,
-          },
+      
         ],
       },
       {
-        company: "Creativ3",
-        timeframe: "2018 - 2022",
-        role: "Lead Designer",
+        company: "Innow8 Apps",
+        timeframe: "July 2023 - November 2023",
+        role: "React Js Developer",
         achievements: [
           <>
-            Developed a design system that unified the brand across multiple platforms, improving
-            design consistency by 40%.
+            Contributed to the development of Heylime, a QR-based interactive game application.
           </>,
           <>
-            Led a cross-functional team to launch a new product line, contributing to a 15% increase
-            in overall company revenue.
+            Implemented new features and enhanced existing functionalities to improve user experience.
           </>,
+           <>
+            Worked closely with the team to resolve Jira tickets, fixing bugs and ensuring smooth gameplay.
+          </>,
+          <>
+            Collaborated in an agile environment to deliver high-quality, scalable code using React.js.
+          </>,
+          
         ],
         images: [],
       },
@@ -155,13 +156,14 @@ const about: About = {
     title: "Studies",
     institutions: [
       {
-        name: "University of Jakarta",
+        name: "Govt Degree College Sarkaghat",
         description: <>Studied software engineering.</>,
       },
-      {
-        name: "Build the Future",
-        description: <>Studied online marketing and personal branding.</>,
+       {
+        name: "Chandigarh University",
+        description: <>Pursuing MCA(Master of Computer Application)</>,
       },
+      
     ],
   },
   technical: {
@@ -169,36 +171,46 @@ const about: About = {
     title: "Technical skills",
     skills: [
       {
-        title: "Figma",
+        title: "React JS",
         description: (
-          <>Able to prototype in Figma with Once UI with unnatural speed.</>
+          <>Skilled in building scalable and dynamic web applications
+           using React.js with a focus on performance and user experience.
+           Experienced in developing reusable components, 
+           managing state efficiently, and optimizing rendering for modern web apps.
+           </>
+           
         ),
-        tags: [
-          {
-            name: "Figma",
-            icon: "figma",
-          },
-        ],
+        // tags: [
+        //   {
+        //     name: "Figma",
+        //     icon: "figma",
+        //   },
+        // ],
         // optional: leave the array empty if you don't want to display images
-        images: [
-          {
-            src: "/images/projects/project-01/cover-02.jpg",
-            alt: "Project image",
-            width: 16,
-            height: 9,
-          },
-          {
-            src: "/images/projects/project-01/cover-03.jpg",
-            alt: "Project image",
-            width: 16,
-            height: 9,
-          },
-        ],
+        // images: [
+        //   {
+        //     src: "/images/projects/project-01/cover-02.jpg",
+        //     alt: "Project image",
+        //     width: 16,
+        //     height: 9,
+        //   },
+        //   {
+        //     src: "/images/projects/project-01/cover-03.jpg",
+        //     alt: "Project image",
+        //     width: 16,
+        //     height: 9,
+        //   },
+        // ],
       },
+      
       {
         title: "Next.js",
         description: (
-          <>Building next gen apps with Next.js + Once UI + Supabase.</>
+          <>Proficient in building server-side
+          rendered (SSR) and static websites with Next.js for fast, SEO-friendly applications.
+          Experienced in routing, API integration, 
+          and data fetching strategies (SSR, SSG, ISR, CSR) to deliver optimized web solutions.
+          </>
         ),
         tags: [
           {
@@ -209,21 +221,55 @@ const about: About = {
             name: "Next.js",
             icon: "nextjs",
           },
-          {
-            name: "Supabase",
-            icon: "supabase",
-          },
+          
         ],
         // optional: leave the array empty if you don't want to display images
-        images: [
-          {
-            src: "/images/projects/project-01/cover-04.jpg",
-            alt: "Project image",
-            width: 16,
-            height: 9,
-          },
-        ],
+        // images: [
+        //   {
+        //     src: "/images/projects/project-01/cover-04.jpg",
+        //     alt: "Project image",
+        //     width: 16,
+        //     height: 9,
+        //   },
+        // ],
       },  
+      {
+        title: "JavaScript",
+        description: (
+          <>I have a strong command of JavaScript, the core language of the web, which allows me to build interactive and dynamic 
+          applications. I work confidently with ES6+ features like arrow functions, template strings, and modules to write clean 
+          and modern code. My knowledge of the DOM and event handling helps me create smooth user interactions,
+           while my experience with asynchronous programming using Promises and async/await makes data fetching and API integration seamless
+          </>
+        ),
+       
+        // optional: leave the array empty if you don't want to display images
+        // images: [
+        //   {
+        //     src: "/images/projects/project-01/cover-04.jpg",
+        //     alt: "Project image",
+        //     width: 16,
+        //     height: 9,
+        //   },
+        // ],
+      },  
+       {
+        title: "GitHub",
+        description: (
+          <>I use GitHub for version control, project collaboration, branch management, and showcasing my coding projects to the developer community.
+          </>
+        ),
+       
+        // optional: leave the array empty if you don't want to display images
+        // images: [
+        //   {
+        //     src: "/images/projects/project-01/cover-04.jpg",
+        //     alt: "Project image",
+        //     width: 16,
+        //     height: 9,
+        //   },
+        // ],
+      }, 
     ],
   },
 };
@@ -231,7 +277,7 @@ const about: About = {
 const blog: Blog = {
   path: "/blog",
   label: "Blog",
-  title: "Writing about design and tech...",
+  title: "Building the Web with React & Passion",
   description: `Read what ${person.name} has been up to recently`,
   // Create new blog posts by adding a new .mdx file to app/blog/posts
   // All posts will be listed on the /blog route
