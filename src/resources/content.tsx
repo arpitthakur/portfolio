@@ -64,9 +64,8 @@ const home: Home = {
   },  
   subline: (
     <>
-      I'm Arpit Thakur, a React Js Developer at{" "}
-      Eunix Tech , where I craft 
-      <br /> Modern Web Applications with React & Next.js
+      Hi, I’m Arpit Thakur — a React.js Developer building fast, scalable, 
+      and modern web applications using React & Next.js.
     </>
   ),
 };
