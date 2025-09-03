@@ -1,0 +1,60 @@
+---
+title: "Understanding Server-Side Rendering (SSR) and Static Site Generation (SSG)"
+summary: "Learn the difference between SSR and SSG in modern web development, their benefits, and when to use them for building fast and scalable applications."
+image: "/images/gallery/nextjs.png"
+publishedAt: "2025-09-03"
+tag: "Rendering"
+---
+
+## About
+
+Rendering strategies are a key part of modern web development. In frameworks like **Next.js**, developers can choose between **Server-Side Rendering (SSR)** and **Static Site Generation (SSG)** to deliver content efficiently. Both approaches improve performance and SEO compared to client-side rendering, but they work differently and suit different use cases.  
+
+Understanding the difference between SSR and SSG helps you decide which rendering method is best for your project.
+
+## What is Server-Side Rendering (SSR)?
+
+Server-Side Rendering (SSR) means that the HTML of a page is generated on the server **for every request**. When a user visits your website, the server fetches data, renders the React components, and sends back fully rendered HTML.  
+
+- **How it works:**  
+  1. User requests a page.  
+  2. Server processes data and renders the page.  
+  3. Browser receives the ready-to-display HTML.  
+
+- **Advantages:**  
+  - Fresh data on every request.  
+  - Great for dynamic content (e.g., dashboards, user profiles).  
+  - SEO friendly since search engines crawl pre-rendered pages.  
+
+- **Disadvantages:**  
+  - Slower than SSG because the server must render on each request.  
+  - Higher server load.  
+
+## What is Static Site Generation (SSG)?
+
+Static Site Generation (SSG) means the HTML is **pre-rendered at build time**. Instead of generating pages on the fly, your site builds once and serves static HTML files for each page.  
+
+- **How it works:**  
+  1. Pages are generated at build time.  
+  2. HTML files are served directly from a CDN or server.  
+  3. Fast load times with no server processing on each request.  
+
+- **Advantages:**  
+  - Super-fast performance.  
+  - Lower server costs (static files can be cached).  
+  - SEO friendly with pre-rendered pages.  
+
+- **Disadvantages:**  
+  - Content is not updated until the site is rebuilt.  
+  - Not ideal for highly dynamic data.  
+
+## When to Use SSR vs SSG?
+
+- Use **SSR** when your application has **dynamic data** that changes frequently (e.g., news feed, e-commerce products).  
+- Use **SSG** when your site has **mostly static content** that doesn’t change often (e.g., blogs, documentation, portfolios).  
+
+Modern frameworks like **Next.js** even allow combining both strategies in a single application, giving you flexibility based on page requirements.  
+
+---
+
+By choosing the right rendering strategy, you can balance **performance, SEO, and scalability** in your web projects. 🚀
